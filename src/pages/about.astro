@@ -1,0 +1,23 @@
+---
+// プロフィール（/about）。中身は src/content/about.md
+import { getEntry, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE } from "../site.config";
+
+const about = await getEntry("about", "about");
+if (!about) throw new Error("src/content/about.md がありません");
+const { Content } = await render(about);
+const { title, catchphrase, icon } = about.data;
+---
+<BaseLayout title={title} description={catchphrase || undefined}>
+  <article class="prose">
+    <header class="profile">
+      {icon && <img class="profile__icon" src={icon} alt="" width="96" height="96" />}
+      <div>
+        <h1>{SITE.author}</h1>
+        {catchphrase && <p class="muted">{catchphrase}</p>}
+      </div>
+    </header>
+    <Content />
+  </article>
+</BaseLayout>

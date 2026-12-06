@@ -1,0 +1,64 @@
+---
+// 全ページ共通の枠（<head>・ヘッダー・フッター）
+import "../styles/global.css";
+import { SITE } from "../site.config";
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+}
+const { title, description = SITE.description, image } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE.name}` : SITE.name;
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const isCurrent = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+const ogImage = image && Astro.site ? new URL(image, Astro.site).href : undefined;
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {Astro.site && <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />}
+    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="ja_JP" />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-header__name" href="/">{SITE.name}</a>
+        <nav class="site-nav" aria-label="メニュー">
+          {SITE.nav.map((item) => (
+            <a href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main class="container site-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        {SITE.links.length > 0 && (
+          <ul class="site-footer__links">
+            {SITE.links.map((link) => (
+              <li><a href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a></li>
+            ))}
+          </ul>
+        )}
+        <p>&copy; {new Date().getFullYear()} {SITE.author}</p>
+      </div>
+    </footer>
+  </body>
+</html>
