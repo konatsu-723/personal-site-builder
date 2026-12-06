@@ -29,7 +29,7 @@ AGENTS.md「1-1. 載せない情報」に当たるものがあれば、理由を
 - `src/site.config.ts`
   - `author`：1の答え
   - `links`：6の答え（`{ label: "X", href: "https://..." }`）
-- アイコン画像を使うなら `public/images/` に置いてもらい、`icon: "/images/ファイル名"`。顔写真は勧めない（イラスト・好きなものの写真を提案）
+- アイコン画像を使うなら `public/images/` に置いてもらい、`icon: "/images/ファイル名"`。顔写真は勧めない（自分で描いたイラスト・自分で撮った好きなものの写真を提案）。AIが勝手に生成しない。他人の絵や既存キャラクターの画像は使わない（AGENTS.md「1-3」）
 
 ### 4. 確認
 `npm run dev` → `http://localhost:4321/about` を見てもらい、直したいところを聞く。
