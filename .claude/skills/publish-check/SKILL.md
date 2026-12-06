@@ -6,6 +6,7 @@ description: 公開（push）前の安全確認と、初回の公開先選び・
 # 公開前チェック
 
 ## 1. 機械チェック
+Mac / Windows 共通：
 ```
 npm run check
 ```
@@ -42,7 +43,7 @@ npm run check
 
 ## 4. 送る（push）
 - ユーザーの「公開してOK」をもらってから、変更を保存（commit）して送る（push）
-- 操作はエディタの画面（VS Codeの「ソース管理」）で案内する。コマンドを使う場合：
+- 操作はエディタの画面（VS Codeの「ソース管理」）で案内する（Mac / Windows で同じ画面）。コマンドを使う場合（Mac / Windows 共通）：
   ```
   git add -A
   git commit -m "記事を追加"

@@ -4,6 +4,8 @@
 
 ## 0. 公開前に必ず
 
+ターミナルで次を打つ（Mac / Windows 共通）。
+
 ```
 npm run check
 ```

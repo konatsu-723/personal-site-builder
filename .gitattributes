@@ -1,0 +1,8 @@
+# Windows と Mac で改行コードをそろえる（差分が全行に出るのを防ぐ）
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary

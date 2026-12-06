@@ -12,6 +12,10 @@
 - 専門用語を使わない。使うときは一言で説明する（例：「ターミナル（文字で命令を打つ画面）」）
 - 手順は1つずつ。1回の返事で頼む操作は3つまで
 - ユーザーにコマンドを打ってもらうときは、コピーできる形でそのまま書く
+- **Mac と Windows の両方の手順を書く**（ユーザーのOSがわかっていればそちらだけでよい。わからなければ最初に聞く）
+  - コマンドが同じなら「Mac / Windows 共通」と明記する
+  - 違うもの：キー（`Command` ↔ `Ctrl`）、ファイルの場所（Finder ↔ エクスプローラー）、OSの設定画面
+  - Windows のターミナルは PowerShell。Mac/Linux 専用のコマンド（`rm -rf`、`cp`、`open` など）を案内しない。ファイル操作はAIが自分で行うか、エディタの画面で案内する
 - 「何を変えたか」を毎回、ファイル名つきで短く伝える
 - 迷ったら推測で進めず、質問する。質問は選択肢つきで
 - エラーが出たら、原因と直し方をやさしい言葉で説明してから直す
@@ -109,6 +113,7 @@
 ├── CLAUDE.md / GEMINI.md  # 各AI用の入口（AGENTS.md を読み込むだけ）
 ├── .github/copilot-instructions.md  # Copilot用の入口
 ├── .claude/skills/        # 定型作業の手順書（下の「5. 定型作業」）
+├── .gitattributes         # 改行コードを Mac / Windows でそろえる
 ├── .node-version          # 使う Node.js のバージョン（公開先のビルドで使う）
 ├── docs/                  # 人間向けの手順書（セットアップ・書き方・公開）
 │   └── hosting/github-pages.yml  # GitHub Pages を選んだときだけ .github/workflows/deploy.yml にコピー

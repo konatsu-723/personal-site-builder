@@ -33,6 +33,7 @@
 ├── CLAUDE.md / GEMINI.md  # 各AI用の入口（AGENTS.md を読み込む）
 ├── .github/copilot-instructions.md  # Copilot用の入口
 ├── .claude/skills/        # AIの定型作業の手順書（記事・プロフィール・デザイン・公開チェック）
+├── .gitattributes         # 改行コードを Mac / Windows でそろえる
 ├── .node-version          # 使う Node.js のバージョン
 ├── docs/                  # 人間向けの手順書
 │   └── hosting/           # 公開先ごとの設定ファイル（GitHub Pages 用）

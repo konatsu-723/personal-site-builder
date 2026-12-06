@@ -13,7 +13,7 @@ AIが見た目を整えて `src/content/blog/` に記事を作る。文章の中
 
 ## 自分で書く場合
 
-`src/content/blog/` に新しいファイルを作る。ファイル名がURLになる（半角英小文字・数字・ハイフンだけ。例：`my-first-post.md`）。
+`src/content/blog/` に新しいファイルを作る（VS Code 左のファイル一覧で `blog` フォルダを右クリック →「新しいファイル」。Mac / Windows 共通）。ファイル名がURLになる（半角英小文字・数字・ハイフンだけ。例：`my-first-post.md`）。
 
 ```md
 ---
@@ -37,6 +37,7 @@ draft: false
 ## 写真を載せる
 
 1. `public/images/<記事のファイル名>/` というフォルダを作り、写真を入れる
+   - VS Code 左のファイル一覧に、写真を Finder（Mac）／エクスプローラー（Windows）からドラッグして入れられる
 2. 本文に `![写真の説明](/images/<記事のファイル名>/photo.jpg)` と書く
 
 ### 写真の位置情報を消す（大事）
