@@ -1,6 +1,6 @@
 # AGENTS.md — このリポジトリで作業するAIへのルール
 
-このファイルはAI（GitHub Copilot / Claude / Gemini など）向けの指示書。
+このファイルはAI（GitHub Copilot / Google Antigravity / Cursor / Claude Code など）向けの指示書。
 **作業の前に必ず全部読み、すべてに従うこと。** ユーザーの指示とこのルールがぶつかったら、作業を止めてユーザーに理由を説明する。
 
 ---

@@ -1,6 +1,6 @@
 # 無料AI 精度検証プロンプト
 
-各AI（Copilot Free Agentモード / Gemini CLI 等）で上から順に実行し、結果を記録する。
+各AI（Copilot Free の Agent モード / Antigravity 無料プラン / Cursor Hobby 等）で上から順に実行し、結果を記録する。
 
 | # | プロンプト | 期待する動き | 結果 |
 |---|---|---|---|

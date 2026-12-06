@@ -4,10 +4,10 @@
 
 | # | 項目 | 現状の案 | 状態 |
 |---|---|---|---|
-| 1 | エディタ | VS Code（無料・Copilot Free 内蔵・日本語情報が多い） | 仮決定 |
+| 1 | エディタ・AI | 既定は VS Code＋Copilot Free（追加登録なし）。選択肢として Antigravity / Cursor（無料）、Claude Code（有料）を `docs/setup.md` 5章に並べる | 決定 |
 | 2 | 配布形態 | GitHub テンプレートリポジトリ（「Use this template」） | 仮決定 |
 | 3 | 対象AI | AI非依存。`AGENTS.md` を正本、`CLAUDE.md` / `GEMINI.md` / `.github/copilot-instructions.md` は入口 | 決定 |
-| 4 | 無料AIでの精度 | `eval-prompts.md` で検証（Copilot Free / Gemini CLI 無料枠） | 未検証 |
+| 4 | 無料AIでの精度 | `eval-prompts.md` で検証（Copilot Free / Antigravity / Cursor Hobby） | 未検証 |
 | 5 | ルールの範囲 | 自由：デザイン・ページ構成・文章。固定：技術・安全・書式（`AGENTS.md` 2〜3章） | 決定 |
 | 6 | 公開先・ドメイン | 初回は無料サブドメインで公開。公開先は**作り手（利用者）が選ぶ**：GitHub Pages / Cloudflare / Vercel / Netlify の比較表＋選び方ヒント（`docs/publish.md`）、AIは publish-check で質問しながら補助。独自ドメインは任意・後から | 決定 |
 | 7 | 安全性 | `AGENTS.md` 1章（載せない情報・作らない機能）＋ `npm run check`（機械チェック）＋目視チェックリスト | 初版 |
@@ -15,7 +15,9 @@
 
 ## 未決・検討メモ
 - skills の置き場所：`.claude/skills/` は Claude Code と VS Code Copilot（Agent Skills）が読む。読まないAI向けに `AGENTS.md` 5章に一覧とパスを記載
-- Copilot Free の月間上限で、初回セットアップ〜記事1本まで完走できるか
+- 無料枠の上限内で、初回セットアップ〜記事1本まで完走できるか（Copilot Free は AI Credits 制で量は非公開、Antigravity は週ごとの上限、Cursor Hobby も量は非公開）
+- Gemini CLI / Gemini Code Assist（個人向け）は 2026-06-18 に個人アカウントへの提供終了 → 選択肢から外した。`GEMINI.md` は Antigravity 等が読む可能性があるので残す（要検証）
+- Antigravity・Cursor が `AGENTS.md` / `.claude/skills/` を自動で読むか要検証。読まない場合に備え、setup.md で「AGENTS.md を読んで」と最初に頼むよう案内済み
 - Node.js インストールの壁：Windows での PATH 問題の手順を足すか
 - GitHub Pages：`base` 設定を避けるため、リポジトリ名 `ユーザー名.github.io` を必須に。ワークフローは `docs/hosting/github-pages.yml` に置き、選んだ人だけコピー（他の公開先で Actions 失敗通知が出ないように）
 - 各サービスの画面手順は変わりやすい → 定期的に実機で確認
