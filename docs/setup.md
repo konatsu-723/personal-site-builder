@@ -42,11 +42,20 @@ git -v
 https://github.com/ で無料アカウントを作る。
 - ユーザー名はサイトのURLに出ることがある。**本名を避けた**ハンドルネームがおすすめ
 
-## 3. キットを自分のものにする
+## 3. キットをコピーする
 
-1. キットのページ（GitHub）を開き、緑の **「Use this template」→「Create a new repository」**
-2. Repository name に好きな名前（例：`my-site`）を入れて作成
-3. できたページの緑の **「Code」** ボタン → URL をコピー
+キットを丸ごとコピーして、自分の GitHub に「リポジトリ」（サイトのファイル一式を置く場所）を作る。
+
+1. GitHub にサインインした状態で、次のURLを開く（「Create a new repository」という画面が出る）
+   - https://github.com/konatsu-723/personal-site-builder/generate
+   - うまく開けないときは、キットのページ https://github.com/konatsu-723/personal-site-builder を開き、ファイル一覧の右上にある緑の **「Use this template」** ボタン →「Create a new repository」
+2. 画面で入力する
+   - **Repository name**：好きな名前（例：`my-site`）。半角英数字とハイフン
+     - GitHub Pages で公開する予定なら `ユーザー名.github.io` にしておく（`docs/publish.md` 2-A）
+   - **Public / Private**：迷ったら **Private**（中身を自分だけが見られる）。GitHub Pages で公開する予定なら Public
+   - 他はそのまま
+3. 緑の **「Create repository」** を押す → 自分のリポジトリのページが開く
+4. そのページの緑の **「Code」** ボタン → 表示された URL（`https://github.com/…`）の横のコピーボタンを押す
 
 ## 4. VS Code で開く
 
