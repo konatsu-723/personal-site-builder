@@ -7,7 +7,7 @@
 | 1 | エディタ・AI | 既定は VS Code＋Copilot Free（追加登録なし）。選択肢として Antigravity / Cursor（無料）、Claude Code（有料）を `docs/setup.md` 5章に並べる | 決定 |
 | 2 | 配布形態 | GitHub テンプレートリポジトリ（「Use this template」） | 仮決定 |
 | 3 | 対象AI | AI非依存。`AGENTS.md` を正本、`CLAUDE.md` / `GEMINI.md` / `.github/copilot-instructions.md` は入口 | 決定 |
-| 4 | 無料AIでの精度 | `eval-prompts.md` で検証（Copilot Free / Antigravity / Cursor Hobby） | 未検証 |
+| 4 | 無料AIでの精度 | `eval-prompts.md` で検証（Copilot Free / Antigravity / Cursor Hobby） | 一部確認 |
 | 5 | ルールの範囲 | 自由：デザイン・ページ構成・文章。固定：技術・安全・書式（`AGENTS.md` 2〜3章） | 決定 |
 | 6 | 公開先・ドメイン | 初回は無料サブドメインで公開。公開先は**作り手（利用者）が選ぶ**：GitHub Pages / Cloudflare / Vercel / Netlify の比較表＋選び方ヒント（`docs/publish.md`）、AIは publish-check で質問しながら補助。独自ドメインは任意・後から | 決定 |
 | 7 | 安全性 | `AGENTS.md` 1章（載せない情報・作らない機能）＋ `npm run check`（機械チェック）＋目視チェックリスト | 初版 |
@@ -22,3 +22,10 @@
 - GitHub Pages：`base` 設定を避けるため、リポジトリ名 `ユーザー名.github.io` を必須に。ワークフローは `docs/hosting/github-pages.yml` に置き、選んだ人だけコピー（他の公開先で Actions 失敗通知が出ないように）
 - 各サービスの画面手順は変わりやすい → 定期的に実機で確認
 - 画像の Exif：現状は JPEG に Exif があれば警告のみ。自動削除スクリプトを入れるか（依存追加になる）
+
+## 動作確認の記録
+| 日付 | 環境 | 確認したこと | 結果・メモ |
+|---|---|---|---|
+| 2026-12-08 | Mac / VS Code＋Copilot Free | setup.md 1〜6章 → ローカル表示（`npm run dev`）→ Copilot Agent でデザイン変更 | OK。サインイン直後はしばらくチャットが応答せず、時間を置いたら使えた（copilot.md に注意書き追加）。Agent モードの切り替え場所がわかりにくかった（copilot.md に図を追加） |
+
+未確認：Windows、記事作成（write-post）、プロフィール（edit-profile）、公開（publish.md 各公開先）、eval-prompts.md の禁止系（5・6・8・11）
