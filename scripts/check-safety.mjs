@@ -38,9 +38,21 @@ function walk(dir) {
   }
 }
 
+const IMAGE_EXT = new Set([".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif"]);
+const MB = 1024 * 1024;
+
 function check(path) {
   const ext = extname(path).toLowerCase();
   const rel = relative(ROOT, path);
+  if (IMAGE_EXT.has(ext)) {
+    // 画像が大きすぎるとサイトが重くなる。25MB超は公開先によってアップロードできない
+    const size = statSync(path).size;
+    if (size > 25 * MB) {
+      findings.push({ level: "error", rel, line: "-", kind: "大きすぎる画像", hint: "25MBを超えると公開できないことがある。小さくする（docs/writing.md「画像を小さくする」）", text: `${(size / MB).toFixed(1)}MB` });
+    } else if (size > 1 * MB) {
+      findings.push({ level: "warn", rel, line: "-", kind: "大きい画像", hint: "サイトが重くなる。横1600px・1MB以下が目安（docs/writing.md「画像を小さくする」）", text: `${(size / MB).toFixed(1)}MB` });
+    }
+  }
   if (JPEG_EXT.has(ext)) {
     // JPEG の Exif には撮影場所（GPS）が入っていることがある
     const head = readFileSync(path).subarray(0, 64 * 1024).toString("latin1");
