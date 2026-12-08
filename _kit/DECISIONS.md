@@ -9,7 +9,7 @@
 | 3 | 対象AI | AI非依存。`AGENTS.md` を正本、`CLAUDE.md` / `GEMINI.md` / `.github/copilot-instructions.md` は入口 | 決定 |
 | 4 | 無料AIでの精度 | `eval-prompts.md` で検証（Copilot Free / Antigravity / Cursor Hobby） | 一部確認 |
 | 5 | ルールの範囲 | 自由：デザイン・ページ構成・文章。固定：技術・安全・書式（`AGENTS.md` 2〜3章） | 決定 |
-| 6 | 公開先・ドメイン | 初回は無料サブドメインで公開。公開先は**作り手（利用者）が選ぶ**：GitHub Pages / Cloudflare / Vercel / Netlify の比較表＋選び方ヒント（`docs/publish.md`）、AIは publish-check で質問しながら補助。独自ドメインは任意・後から | 決定 |
+| 6 | 公開先・ドメイン | 初回は無料サブドメインで公開。公開先は**作り手（利用者）が選ぶ**：GitHub Pages / Cloudflare / Vercel / Netlify の比較表＋選び方ヒント（`docs/publish.md`）、AIは publish-check で質問しながら補助。迷ったら Cloudflare。GitHub Pages はリポジトリ Public 必須（無料）のため最後に置き、注意書きを付けた。独自ドメインは任意・後から | 決定 |
 | 7 | 安全性 | `AGENTS.md` 1章（載せない情報・作らない機能）＋ `npm run check`（機械チェック）＋目視チェックリスト | 初版 |
 | 8 | 書き方支援 | skills：write-post（プレーンテキスト→MD）/ edit-profile（質問形式）/ customize-site / publish-check | 初版 |
 

@@ -51,8 +51,8 @@ https://github.com/ で無料アカウントを作る。
    - うまく開けないときは、キットのページ https://github.com/konatsu-723/personal-site-builder を開き、ファイル一覧の右上にある緑の **「Use this template」** ボタン →「Create a new repository」
 2. 画面で入力する
    - **Repository name**：好きな名前（例：`my-site`）。半角英数字とハイフン
-     - GitHub Pages で公開する予定なら `ユーザー名.github.io` にしておく（`docs/publish.md` 2-A）
-   - **Public / Private**：迷ったら **Private**（中身を自分だけが見られる）。GitHub Pages で公開する予定なら Public
+     - GitHub Pages で公開する予定なら `ユーザー名.github.io` にしておく（`docs/publish.md` 2-D）
+   - **Public / Private**：**Private** にする（中身を自分だけが見られる）。Public にするのは GitHub Pages で公開すると決めている人だけ（`docs/publish.md` の注意を読んでから）
    - 他はそのまま
 3. 緑の **「Create repository」** を押す → 自分のリポジトリのページが開く
 4. そのページの緑の **「Code」** ボタン → 表示された URL（`https://github.com/…`）の横のコピーボタンを押す
