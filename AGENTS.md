@@ -142,6 +142,7 @@
 ├── .gitattributes         # 改行コードを Mac / Windows でそろえる
 ├── .node-version          # 使う Node.js のバージョン（公開先のビルドで使う）
 ├── docs/                  # 人間向けの手順書（セットアップ・書き方・公開）
+│   ├── copilot.md         # GitHub Copilot の使い方
 │   └── hosting/github-pages.yml  # GitHub Pages を選んだときだけ .github/workflows/deploy.yml にコピー
 ├── scripts/check-safety.mjs  # 公開前の安全チェック
 ├── public/                # そのまま公開されるファイル（画像・favicon）

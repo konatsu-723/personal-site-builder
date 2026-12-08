@@ -14,7 +14,7 @@
 - ネットで調べたり、AIに質問したりできること
 
 ## はじめ方
-1. [docs/setup.md](docs/setup.md) の通りに準備する
+1. [docs/setup.md](docs/setup.md) の通りに準備する（Copilot の使い方は [docs/copilot.md](docs/copilot.md)）
 2. AI に「プロフィールを書きたい」と話しかける
 3. AI に「記事を書きたい」と話しかける（[docs/writing.md](docs/writing.md)）
 4. 公開先を選んで公開する（[docs/publish.md](docs/publish.md)）。最初は無料のURLでOK
@@ -36,6 +36,7 @@
 ├── .gitattributes         # 改行コードを Mac / Windows でそろえる
 ├── .node-version          # 使う Node.js のバージョン
 ├── docs/                  # 人間向けの手順書
+│   ├── copilot.md         # GitHub Copilot の使い方
 │   └── hosting/           # 公開先ごとの設定ファイル（GitHub Pages 用）
 ├── scripts/check-safety.mjs  # 公開前の安全チェック
 ├── public/                # 画像など、そのまま公開されるファイル

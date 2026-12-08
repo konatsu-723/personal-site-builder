@@ -84,8 +84,7 @@ https://github.com/ で無料アカウントを作る。
 - ChatGPT・Gemini・Claude などのブラウザで使うチャットは、ファイルを直接編集できない。文章を整えてもらい、自分で貼り付ける使い方ならできる
 
 ### A. GitHub Copilot
-1. VS Code の右上（または左）の **チャットアイコン** を押し、GitHub アカウントでサインインする（無料プラン「Copilot Free」になる）
-2. チャット欄のモードを **「Agent」** にする（AIがファイルを直接編集できるようになる）
+**[docs/copilot.md](copilot.md)** の通りにやる（画面の開き方・サインイン・Agent モード・作業の確認のしかた）。
 
 ### B. Google Antigravity
 1. https://antigravity.google/ からダウンロードしてインストールし、Google アカウントでサインインする
